@@ -6,7 +6,12 @@ Visualisation de la répartition des richesses.
 
 - `pnpm dev` développement
 - `pnpm build` build de production, et c'est le contrôle : il type-check et échoue sur une erreur de compilation
-- `pnpm lint`\n- `pnpm data` régénère les données depuis `scripts/build-data.mjs`. Les données sont cuites au build, jamais fetchées à la volée.
+- `pnpm lint`
+- `pnpm data` régénère les données depuis `scripts/build-data.mjs`. Les données sont cuites au build, jamais fetchées à la volée.
+
+## Failles de sécurité
+
+`.github/workflows/security-fixes.yml` corrige chaque nuit les paquets touchés et pousse sur `master` si le site compile ; sinon il ouvre un ticket et ne pousse rien. Le paquet `shadcn` reste hors des dépendances : son CLI amenait l'essentiel des failles.
 
 ## Stack
 

@@ -1,0 +1,5 @@
+allowBuilds:
+  # Compile un binaire de secours, jamais utile ici : pnpm installe le binaire tout fait.
+  unrs-resolver: false
+overrides:
+  cross-spawn@7: ^7.1.2
