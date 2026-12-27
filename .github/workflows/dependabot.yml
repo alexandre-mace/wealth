@@ -1,0 +1,14 @@
+name: Dependabot
+
+on: pull_request
+
+permissions: {}
+
+jobs:
+  merge:
+    if: github.event.pull_request.user.login == 'dependabot[bot]'
+    permissions:
+      contents: write
+      pull-requests: write
+      statuses: read
+    uses: alexandre-mace/dev-standards/.github/workflows/dependabot-merge.yml@main
