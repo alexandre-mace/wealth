@@ -11,7 +11,7 @@ Visualisation de la répartition des richesses.
 
 ## Failles de sécurité
 
-`.github/workflows/security-fixes.yml` corrige chaque nuit les paquets touchés et pousse sur `master` si le site compile ; sinon il ouvre un ticket et ne pousse rien.
+`.github/workflows/security-fixes.yml` corrige chaque nuit les paquets touchés et pousse sur `main` si le site compile ; sinon il ouvre un ticket et ne pousse rien.
 
 ## Stack
 
